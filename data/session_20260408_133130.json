@@ -1,0 +1,19 @@
+{
+  "expenses": [
+    {
+      "amount": 250,
+      "category": "coffee"
+    },
+    {
+      "amount": 50,
+      "category": "travel"
+    }
+  ],
+  "tasks": [
+    {
+      "task": "Prepare for test",
+      "urgency": "very high",
+      "done": false
+    }
+  ]
+}
